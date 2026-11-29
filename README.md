@@ -1,131 +1,87 @@
 <!-- AGHIL ECHRESH | GitHub Profile -->
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/Aghil-Echresh/Aghil-Echresh/main/assets/aghil-neon-banner.svg" width="100%" alt="Aghil Echresh — AI, Web & Automation" />
+<div align="center">
 
 <h1>عقیل عچرش | Aghil Echresh</h1>
-<h3>AI Builder · Web Developer · Automation Enthusiast</h3>
+
+<p><b>AI · Web · Android · Automation</b></p>
 
 <p>
-  <a href="https://github.com/Aghil-Echresh"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://aghil-echresh.github.io/paiam/"><img src="https://img.shields.io/badge/Personal_Website-Visit-0A7B50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website"/></a>
-  <a href="https://www.instagram.com/aghil_echresh83/"><img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Aghil-Echresh&style=for-the-badge&color=2563eb" alt="Profile views"/>
+  <a href="https://aghil-echresh.github.io/"><img src="https://img.shields.io/badge/PROFILE-OPEN-0B8FA4?style=for-the-badge&logo=github" alt="Profile website"></a>
+  <a href="https://aghil-echresh.github.io/Aghil.Echresh/control-center.html"><img src="https://img.shields.io/badge/PROJECT-COMMAND_CENTER-5178E8?style=for-the-badge&logo=github" alt="Project command center"></a>
+  <a href="https://www.instagram.com/aghil_echresh83/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-<p><em>ایده‌ها را به ابزارهای واقعی، کاربردی و قابل استفاده تبدیل می‌کنم.</em></p>
+<p><i>ایده‌ها را به ابزارهای کاربردی تبدیل می‌کنم؛ سپس آزمایش می‌کنم، اصلاح می‌کنم و بهترشان می‌کنم.</i></p>
 
 </div>
 
 ---
 
-## 👋 درباره من | About Me
+## درباره من
 
-من **عقیل عچرش (Aghil Echresh)** هستم. روی ساخت پروژه‌های کاربردی در زمینه هوش مصنوعی، توسعه وب، ابزارهای موبایل و اتوماسیون کار می‌کنم. عاشق یادگیری عملی‌ام: ساختن، آزمایش‌کردن، پیدا کردن ایرادها و بهترکردن محصول تا جایی که واقعاً به درد بخورد.
+من عقیل عچرش هستم و روی ساخت پروژه‌های عملی در زمینهٔ هوش مصنوعی، توسعهٔ وب، ابزارهای اندروید، اتوماسیون و زیرساخت کار می‌کنم. تمرکز من روی یادگیری از راه ساختن، بررسی شفاف خطاها و ارائهٔ ابزارهایی است که کاربرد واقعی داشته باشند.
 
-I build practical projects across AI, web development, mobile tools, and automation. My workflow is simple: learn by building, test honestly, improve continuously, and ship useful things.
+**چرخهٔ کار:** ایده ← طراحی ← پیاده‌سازی ← آزمون ← اصلاح
 
-> **Learn → Build → Test → Ship → Improve** 🔁
-
-## 🧭 What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI & Intelligent Tools
-- AI-powered applications and chatbots
-- API integrations and assistant workflows
-- Experiments with local and hosted AI
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Web & Backend
-- Responsive web experiences
-- Node.js, APIs and backend services
-- Data-driven applications
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Automation & Cloud
-- GitHub Actions and CI/CD
-- Deployment workflows
-- Supabase, PostgreSQL and authentication
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Mobile & Practical Apps
-- Android-focused experiments
-- Lightweight utilities and integrations
-- Prototypes shaped by real-world needs
-
-</td>
-</tr>
-</table>
-
-## 🧰 Technology Toolkit
+## مرکز فرماندهی پروژه‌ها
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,javascript,nodejs,html,css,express,postgres,supabase,sqlite,git,github,githubactions,linux,vscode,androidstudio&perline=5" alt="Technologies and tools"/>
+[![Open Command Center](https://img.shields.io/badge/بازکردن-مرکز_فرماندهی-0B8FA4?style=for-the-badge&logo=github)](https://aghil-echresh.github.io/Aghil.Echresh/control-center.html)
 
 </div>
 
-## 🧭 مرکز فرماندهی پروژه‌ها | Project Command Center
+مرکز فرماندهی برای جست‌وجو و دسته‌بندی مخازن عمومی، بازکردن README، دسترسی به GitHub Actions و مشاهدهٔ وضعیت بررسی‌ها طراحی شده است. مخازن خصوصی در صفحهٔ عمومی فهرست نمی‌شوند.
 
-[![Open Command Center](https://img.shields.io/badge/OPEN-PROJECT_COMMAND_CENTER-0B8FA4?style=for-the-badge&logo=github)](https://aghil-echresh.github.io/Aghil.Echresh/control-center.html)
+## وب‌سایت پروفایل
 
-پنل فارسی و یکپارچه برای جست‌وجو و دسته‌بندی مخازن عمومی، دسترسی به کد و README، لینک وب‌سایت‌های منتشرشده و مشاهدهٔ آخرین وضعیت CI. مخازن خصوصی فقط از داخل حساب مالک قابل مشاهده‌اند و در پنل عمومی فهرست نمی‌شوند.
+[**ورود به وب‌سایت رسمی پروفایل**](https://aghil-echresh.github.io/)
 
----
+صفحهٔ اصلی با طراحی واکنش‌گرا، فهرست زندهٔ مخازن عمومی و پیوندهای مستقیم پروژه‌ها.
 
-## 🚀 Featured Projects
+## پروژه‌های شاخص
 
-| Project | What it explores |
-|---|---|
-| [🤖 AI Melli](https://github.com/Aghil-Echresh/ai_melli) | AI experiments, automation and workflows |
-| [🛒 Supermarket Komil](https://github.com/Aghil-Echresh/supermarket-komil) | Tools and automation for a real-world small business |
-| [📒 Online Account Book](https://github.com/Aghil-Echresh/apk3) | App development and data workflows |
-| [💬 WhatsApp ChatGPT Bot](https://github.com/Aghil-Echresh/whatsapp-chatgpt-bot) | Messaging automation and AI integration |
-| [🎙️ Sara AI Persona](https://github.com/Aghil-Echresh/Sara-AI-Persona) | A personal AI assistant project |
-| [📦 Browse all repositories](https://github.com/Aghil-Echresh?tab=repositories) | More experiments, utilities and ongoing work |
+| پروژه | حوزه | توضیح |
+|---|---|---|
+| [Aghil.Echresh](https://github.com/Aghil-Echresh/Aghil.Echresh) | شبکه و زیرساخت | مرکز فرماندهی، داشبورد فارسی و ابزارهای Mihomo |
+| [AI Melli](https://github.com/Aghil-Echresh/ai_melli) | هوش مصنوعی | گردش‌کارهای تولید متن و تصویر با GitHub Actions |
+| [Sara AI Persona](https://github.com/Aghil-Echresh/Sara-AI-Persona) | هوش مصنوعی | دستیار فارسی با رابط گفتگو و سرویس‌های پشتیبان |
+| [Supermarket Komil](https://github.com/Aghil-Echresh/supermarket-komil) | کسب‌وکار | ابزارها و اتوماسیون سوپرمارکت کمیل |
+| [AI Voice App](https://github.com/Aghil-Echresh/ai_voice_app) | هوش مصنوعی | برنامهٔ صوتی و رابط وب |
+| [Invoice App](https://github.com/Aghil-Echresh/apk3) | کسب‌وکار | رابط ثبت هوشمند فاکتور و داده‌های مالی |
+| [WhatsApp ChatGPT Bot](https://github.com/Aghil-Echresh/whatsapp-chatgpt-bot-official) | اتوماسیون | اتصال WhatsApp Cloud API و OpenAI |
 
-## 📊 GitHub at a Glance
+## حوزه‌ها و ابزارها
+
+- **هوش مصنوعی:** دستیارها، چت‌بات‌ها، پردازش صدا و اتصال مدل‌ها
+- **وب و بک‌اند:** HTML، CSS، JavaScript، Python، Node.js و API
+- **موبایل:** پروژه‌های Android و ابزارهای Termux
+- **اتوماسیون:** GitHub Actions، گردش‌کارها و سرویس‌های ابری
+
+## فناوری‌ها
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Aghil-Echresh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aghil-Echresh&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Aghil-Echresh&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="80%"/>
+<img src="https://skillicons.dev/icons?i=python,javascript,nodejs,html,css,react,postgres,supabase,sqlite,git,github,githubactions,linux,androidstudio&perline=7" alt="Technology stack">
 
 </div>
 
-## 🐍 Contribution Garden
+## آمار GitHub
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Aghil-Echresh/Aghil-Echresh/output/github-contribution-grid-snake.svg" alt="Contribution activity animation" width="100%"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aghil-Echresh&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aghil-Echresh&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages">
 
 </div>
 
-## 🤝 Connect
+## ارتباط
 
 <div align="center">
 
-<a href="https://github.com/Aghil-Echresh">GitHub</a> ·
-<a href="https://aghil-echresh.github.io/paiam/">Personal Website</a> ·
-<a href="https://www.instagram.com/aghil_echresh83/">Instagram</a>
+[GitHub](https://github.com/Aghil-Echresh) · [وب‌سایت](https://aghil-echresh.github.io/) · [Instagram](https://www.instagram.com/aghil_echresh83/)
 
-### Build useful things. Keep learning. Make it real. ✨
-
-<sub>Made with curiosity, persistence, and ☕</sub>
+**Build useful things. Keep learning. Make it real.**
 
 </div>

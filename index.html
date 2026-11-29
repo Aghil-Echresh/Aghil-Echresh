@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="وب‌سایت رسمی عقیل عچرش؛ معرفی پروژه‌ها، ابزارها و آزمایشگاه توسعه">
+<title>عقیل عچرش | توسعه، هوش مصنوعی و اتوماسیون</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07111f;--panel:#0d1b2d;--panel2:#12253c;--line:#29415e;--text:#eef6ff;--muted:#9aafc9;--cyan:#55d9ea;--blue:#789cff;--mint:#65e0b1;--violet:#b69bff;--amber:#ffd18b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#1b476555,transparent 35%),radial-gradient(ellipse at 90% 18%,#553b7750,transparent 34%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{width:min(1160px,calc(100% - 30px));margin:auto;padding:22px 0 42px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.mark{width:44px;height:44px;border-radius:15px;background:linear-gradient(140deg,var(--cyan),var(--blue) 62%,var(--violet));display:grid;place-items:center;color:#07111f;font-weight:900;font-size:17px;box-shadow:0 8px 34px #55d9ea33}.brand small{display:block;color:var(--muted);font:10px monospace;letter-spacing:2px;direction:ltr;margin-top:2px}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a,.btn{border:1px solid var(--line);background:#0e1c2eaa;padding:9px 13px;border-radius:12px;font-size:12px;transition:.2s}.nav a:hover,.btn:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.hero{padding:66px 0 38px;display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center}.eyebrow{color:var(--cyan);font:700 11px monospace;letter-spacing:2px}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.35;margin:12px 0 10px}.hero h1 span{background:linear-gradient(90deg,var(--cyan),#c1b2ff);background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:2.1;max-width:720px;font-size:14px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn.primary{background:linear-gradient(110deg,#2fc0d6,#6587f2);border-color:transparent;color:#061321;font-weight:800}.profile-card{border:1px solid var(--line);background:linear-gradient(145deg,#10243b,#0b1728);border-radius:24px;padding:22px;box-shadow:0 26px 80px #0004}.avatar{width:76px;height:76px;border-radius:24px;border:2px solid #55d9ea66;display:block;margin-bottom:16px}.profile-card h2{font-size:18px;margin:0}.profile-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:7px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}.stat{background:#081525;border:1px solid #243a54;border-radius:14px;padding:12px;text-align:center}.stat b{display:block;font-size:20px;color:var(--cyan)}.stat span{font-size:10px;color:var(--muted)}
+.section{margin-top:32px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.section-head h2{margin:0;font-size:22px}.section-head small{font:10px monospace;letter-spacing:2px;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature,.repo,.info{border:1px solid var(--line);background:linear-gradient(145deg,#102239,#0b1728);border-radius:18px;padding:17px}.feature b{display:block;font-size:14px;margin:8px 0}.feature p,.info p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}.feature .ico{font-size:23px}
+.panel{border:1px solid var(--line);background:#0b1728d9;border-radius:22px;padding:18px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.search{flex:1;min-width:190px;border:1px solid var(--line);background:#071321;color:var(--text);border-radius:12px;padding:11px 13px;outline:none}.search:focus{border-color:var(--cyan)}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#0d1c2e;color:var(--muted);padding:8px 11px;border-radius:10px;cursor:pointer;font-size:11px}.filter.active,.filter:hover{background:#133c50;border-color:var(--cyan);color:var(--text)}
+.repo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.repo{min-width:0;display:flex;flex-direction:column;gap:9px}.repo h3{font-size:14px;margin:0}.slug{font:10px monospace;color:var(--cyan);direction:ltr;text-align:right;overflow-wrap:anywhere}.repo p{font-size:11px;color:var(--muted);line-height:1.8;margin:0;flex:1}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #2b4661;border-radius:20px;padding:4px 8px;color:#b8cce2;font-size:9px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:5px}.actions a{font-size:10px;color:var(--cyan);border:1px solid #2a4861;padding:7px 9px;border-radius:9px}.actions a:hover{background:#13334a}.empty{padding:20px;color:var(--muted);text-align:center;grid-column:1/-1}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.footer{border-top:1px solid var(--line);margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:11px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:42px}.profile-card{max-width:520px}.features{grid-template-columns:repeat(2,1fr)}.repo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.shell{width:min(100% - 22px,1160px)}.hero{padding-top:34px}.hero h1{font-size:32px}.features,.repo-grid,.info-grid{grid-template-columns:1fr}.nav{width:100%}.nav a{flex:1;text-align:center}.stats{gap:6px}.stat{padding:9px 4px}.stat b{font-size:17px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top">
+ <a class="brand" href="#top"><span class="mark">AE</span><span><b>AGHIL ECHRESH</b><small>BUILD · TEST · IMPROVE</small></span></a>
+ <nav class="nav" aria-label="ناوبری اصلی"><a href="#work">پروژه‌ها</a><a href="#about">درباره</a><a href="https://github.com/Aghil-Echresh" target="_blank" rel="noopener">GitHub ↗</a></nav>
+</header>
+<section class="hero" id="top">
+ <div>
+  <div class="eyebrow">PERSONAL DEVELOPER HUB</div>
+  <h1>ایده را به <span>ابزار واقعی</span> تبدیل کن.</h1>
+  <p>من عقیل عچرش هستم. روی پروژه‌های کاربردی در زمینهٔ هوش مصنوعی، وب، ابزارهای اندروید، اتوماسیون و زیرساخت کار می‌کنم. این صفحه نقطهٔ شروع برای شناخت پروژه‌ها و دسترسی به مخازن اصلی است.</p>
+  <div class="hero-actions"><a class="btn primary" href="https://aghil-echresh.github.io/Aghil.Echresh/control-center.html">ورود به مرکز فرماندهی ↗</a><a class="btn" href="https://github.com/Aghil-Echresh?tab=repositories">همهٔ مخازن GitHub ↗</a></div>
+ </div>
+ <aside class="profile-card">
+  <img class="avatar" src="https://avatars.githubusercontent.com/u/219194699?v=4" alt="تصویر پروفایل GitHub">
+  <h2>عقیل عچرش | Aghil Echresh</h2>
+  <p>توسعه‌دهندهٔ پروژه‌های مستقل، ابزارهای هوشمند و راهکارهای عملی برای کارهای روزمره.</p>
+  <div class="stats"><div class="stat"><b id="repoCount">—</b><span>مخزن عمومی</span></div><div class="stat"><b id="followers">—</b><span>دنبال‌کننده</span></div><div class="stat"><b>∞</b><span>ایده برای ساخت</span></div></div>
+ </aside>
+</section>
+<section class="section" id="about">
+ <div class="section-head"><h2>حوزه‌های کاری</h2><small>FOCUS AREAS</small></div>
+ <div class="features">
+  <article class="feature"><div class="ico">🤖</div><b>هوش مصنوعی</b><p>دستیارها، چت‌بات‌ها، ابزارهای صوتی و اتصال مدل‌ها.</p></article>
+  <article class="feature"><div class="ico">🌐</div><b>وب و اپلیکیشن</b><p>رابط‌های واکنش‌گرا، داشبوردها و ابزارهای تحت وب.</p></article>
+  <article class="feature"><div class="ico">📱</div><b>اندروید و ترموکس</b><p>ابزارهای موبایل، اسکریپت‌ها و تجربه‌های کاربردی.</p></article>
+  <article class="feature"><div class="ico">⚙️</div><b>اتوماسیون و زیرساخت</b><p>GitHub Actions، سرویس‌های پشتیبان و گردش‌کارها.</p></article>
+ </div>
+</section>
+<section class="section" id="work">
+ <div class="section-head"><h2>مخازن و پروژه‌ها</h2><small>PUBLIC REPOSITORIES</small></div>
+ <div class="panel">
+  <div class="toolbar"><input id="search" class="search" type="search" placeholder="جست‌وجوی نام یا توضیح پروژه…" aria-label="جست‌وجوی پروژه"><div id="filters" class="filters"><button class="filter active" data-cat="همه">همه</button><button class="filter" data-cat="هوش مصنوعی">هوش مصنوعی</button><button class="filter" data-cat="وب و سایت">وب و سایت</button><button class="filter" data-cat="موبایل و اندروید">موبایل و اندروید</button><button class="filter" data-cat="شبکه و زیرساخت">شبکه و زیرساخت</button><button class="filter" data-cat="کسب‌وکار">کسب‌وکار</button><button class="filter" data-cat="ابزار و آرشیو">ابزار و آرشیو</button></div></div>
+  <div id="status" style="font-size:11px;color:var(--muted);margin:0 0 13px" aria-live="polite">در حال دریافت فهرست عمومی از GitHub…</div>
+  <div class="repo-grid" id="repos"><div class="empty">در حال بارگذاری پروژه‌ها…</div></div>
+ </div>
+</section>
+<section class="section info-grid">
+ <article class="info"><div class="section-head"><h2>مرکز فرماندهی</h2><small>CONTROL CENTER</small></div><p>برای جست‌وجو و دسته‌بندی مخازن، دسترسی به README و GitHub Actions و بررسی وضعیت اجرای گردش‌کارها، از پنل مرکزی استفاده کن.</p><div class="actions"><a href="https://aghil-echresh.github.io/Aghil.Echresh/control-center.html">بازکردن کنترل‌سنتر ↗</a></div></article>
+ <article class="info"><div class="section-head"><h2>راه‌های ارتباط</h2><small>CONNECT</small></div><p>صفحه‌های رسمی و عمومی برای دنبال‌کردن پروژه‌ها و فعالیت‌ها.</p><div class="actions"><a href="https://github.com/Aghil-Echresh">GitHub ↗</a><a href="https://www.instagram.com/aghil_echresh83/">Instagram ↗</a><a href="https://aghil-echresh.github.io/paiam/">وب‌سایت ↗</a></div></article>
+</section>
+<footer class="footer"><span>© <span id="year"></span> Aghil Echresh</span><span>صفحهٔ معرفی عمومی؛ مخازن خصوصی در این فهرست نمایش داده نمی‌شوند.</span></footer>
+</main>
+<script>
+const META={
+ "Aghil.Echresh":["شبکه و زیرساخت","مرکز فرماندهی Mihomo، مدیریت اشتراک‌ها و داشبورد فارسی."],
+ "ai_melli":["هوش مصنوعی","ابزارهای تولید متن و تصویر بر پایهٔ گردش‌کارهای GitHub Actions."],
+ "ai_voice_app":["هوش مصنوعی","برنامهٔ صوتی هوشمند با رابط وب و بخش‌های پردازش صدا."],
+ "Sara-AI-Persona":["هوش مصنوعی","دستیار فارسی سارا با رابط گفتگو، حافظه و سرویس‌های پشتیبان."],
+ "supermarket-komil":["کسب‌وکار","سامانهٔ ابزارها و اتوماسیون سوپرمارکت کمیل."],
+ "apk3":["کسب‌وکار","رابط ثبت هوشمند فاکتور و کار با داده‌های مالی."],
+ "whatsapp-chatgpt-bot-official":["هوش مصنوعی","اتصال WhatsApp Cloud API به OpenAI."],
+ "paiam":["وب و سایت","وب‌سایت شخصی و صفحهٔ معرفی."],
+ "IPTV":["شبکه و زیرساخت","فهرست شبکه‌ها، مدیریت playlist و ابزارهای IPTV."],
+ "supermarket":["شبکه و زیرساخت","نسخهٔ داشبورد Mihomo بر پایهٔ پروژهٔ metacubexd."]
+};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let repos=[],category="همه";
+function draw(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ const list=repos.filter(r=>{
+  const m=META[r.name]||["ابزار و آرشیو",r.description||"مخزن عمومی GitHub"];
+  return (category==="همه"||m[0]===category)&&(!q||[r.name,r.description,m[0],m[1]].join(" ").toLowerCase().includes(q));
+ });
+ const root=document.getElementById("repos");
+ if(!list.length){root.innerHTML='<div class="empty">پروژه‌ای با این جست‌وجو پیدا نشد.</div>';return;}
+ root.innerHTML=list.map(r=>{
+  const m=META[r.name]||["ابزار و آرشیو",r.description||"برای جزئیات بیشتر README را ببین."];
+  const repo=r.html_url;
+  const readme=repo+"/blob/"+encodeURIComponent(r.default_branch||"main")+"/README.md";
+  return '<article class="repo"><h3>'+esc(r.name)+'</h3><div class="slug">'+esc(r.full_name)+'</div><p>'+esc(m[1]||r.description||"پروژهٔ عمومی در حساب GitHub.")+'</p><div class="chips"><span class="chip">'+esc(m[0])+'</span>'+(r.fork?'<span class="chip">Fork</span>':'<span class="chip">Personal project</span>')+'</div><div class="actions"><a href="'+esc(repo)+'" target="_blank" rel="noopener">مخزن ↗</a><a href="'+esc(readme)+'" target="_blank" rel="noopener">README ↗</a><a href="'+esc(repo+'/actions')+'" target="_blank" rel="noopener">Actions ↗</a></div></article>';
+ }).join("");
+ document.getElementById("status").textContent=list.length.toLocaleString("fa-IR")+" پروژه از "+repos.length.toLocaleString("fa-IR")+" مخزن عمومی";
+}
+async function load(){
+ try{
+  const [repoRes,userRes]=await Promise.all([
+   fetch("https://api.github.com/users/Aghil-Echresh/repos?per_page=100&type=public&sort=updated",{headers:{Accept:"application/vnd.github+json"},cache:"no-store"}),
+   fetch("https://api.github.com/users/Aghil-Echresh",{headers:{Accept:"application/vnd.github+json"},cache:"no-store"})
+  ]);
+  if(!repoRes.ok)throw new Error("GitHub API "+repoRes.status);
+  const all=await repoRes.json();
+  repos=all.filter(r=>!r.private&&r.owner?.login?.toLowerCase()==="aghil-echresh");
+  document.getElementById("repoCount").textContent=repos.length.toLocaleString("fa-IR");
+  if(userRes.ok){const u=await userRes.json();document.getElementById("followers").textContent=Number(u.followers||0).toLocaleString("fa-IR");}
+  draw();
+ }catch(e){
+  document.getElementById("status").textContent="اتصال زنده به GitHub برقرار نشد؛ از پیوند کنترل‌سنتر یا فهرست مخازن استفاده کن.";
+  document.getElementById("repos").innerHTML='<div class="empty">فهرست زنده فعلاً در دسترس نیست. <a href="https://github.com/Aghil-Echresh?tab=repositories" style="color:var(--cyan)">مشاهدهٔ مخازن در GitHub ↗</a></div>';
+ }
+}
+document.getElementById("search").addEventListener("input",draw);
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;category=b.dataset.cat;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));draw();});
+document.getElementById("year").textContent=new Date().getFullYear();
+load();
+</script>
+</body>
+</html>

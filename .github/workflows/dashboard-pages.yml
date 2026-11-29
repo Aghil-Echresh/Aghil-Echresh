@@ -1,9 +1,10 @@
-name: Deploy Developer Dashboard to GitHub Pages
+name: Deploy Aghil Developer Profile and Dashboard to GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
+      - "index.html"
       - "aghil-developer-dashboard.html"
       - ".github/workflows/dashboard-pages.yml"
   workflow_dispatch:
@@ -27,12 +28,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Prepare site
+      - name: Prepare profile site
         run: |
           set -euo pipefail
+          test -f index.html
           test -f aghil-developer-dashboard.html
           mkdir -p _site
-          cp aghil-developer-dashboard.html _site/index.html
+          cp index.html _site/index.html
+          cp aghil-developer-dashboard.html _site/aghil-developer-dashboard.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
